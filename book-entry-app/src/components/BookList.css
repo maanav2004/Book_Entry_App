@@ -1,0 +1,20 @@
+.list-heading{
+    font-size: 30px;
+}
+.list-div{
+    width: 300px;
+    margin: 0;
+    justify-content: center;
+    margin-left: 50px;
+    margin-top: 10px;
+    text-align: center;
+    border: 1px solid black;
+}
+.content-list{
+    border:1px solid grey;
+    margin:10px;
+}
+.list-btn{
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
